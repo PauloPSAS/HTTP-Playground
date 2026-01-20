@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 HTTP Playground</h1>
+            <p>Visualize e teste requisições HTTP de forma interativa</p>
+        </header>
+
+        <div class="main-content">
+            <div class="card">
+                <h2>📤 Requisição</h2>
+
+                <div class="method-selector">
+                    <button class="method-btn get active" data-method="GET">GET</button>
+                    <button class="method-btn post" data-method="POST">POST</button>
+                    <button class="method-btn put" data-method="PUT">PUT</button>
+                    <button class="method-btn delete" data-method="DELETE">DELETE</button>
+                    <button class="method-btn patch" data-method="PATCH">PATCH</button>
+                    <button class="method-btn head" data-method="HEAD">HEAD</button>
+                    <button class="method-btn options" data-method="OPTIONS">OPTIONS</button>
+                    <button class="method-btn trace" data-method="TRACE">TRACE</button>
+                </div>
+
+                <div class="input-group">
+                    <label>URL da API</label>
+                    <input type="text" id="url"
+                        value="https://jsonplaceholder.typicode.com/posts/1">
+                </div>
+
+                <div class="input-group" id="bodyGroup" style="display: none;">
+                    <label>Body (JSON)</label>
+                    <textarea id="body"></textarea>
+                </div>
+
+                <button class="send-btn" id="sendBtn">Enviar Requisição</button>
+            </div>
+
+            <div class="card">
+                <h2>📥 Resposta</h2>
+                <div class="response-area" id="responseArea">
+                    <p style="color: #999; text-align: center; padding: 40px 20px;">
+                        Selecione um método HTTP e clique em "Enviar Requisição"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
